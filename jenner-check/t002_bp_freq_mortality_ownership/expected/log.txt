@@ -1,0 +1,31 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA HospInfo_analytic_file_tok
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote HospInfo_analytic_file_tok (30 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA HospInfo_analytic_file
+
+
+NOTE: Read 30 rows from HospInfo_analytic_file_tok.
+NOTE: Wrote HospInfo_analytic_file (30 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: What is the mortality rate based on Hospital ownership?.
+NOTE: Option TITLE2 changed to Rationale: ownership might impact quality of care. private vs. government.By combining Hospital Ownership and Mortality_national_comparison, we can seequality care breakdown across the various Hospital..
+NOTE: Option FOOTNOTE1 changed to Observation:Further analysis indicates that physician owned Hospital were	25 pct Above Average in compare to 89 pct Local Government Same National	as National Average.
+NOTE: DATA mortality
+
+
+NOTE: Read 30 rows from HospInfo_analytic_file.
+NOTE: Wrote mortality (21 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

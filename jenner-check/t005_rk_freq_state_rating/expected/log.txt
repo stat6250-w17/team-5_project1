@@ -1,0 +1,24 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA HospInfo_analytic_file_tok
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote HospInfo_analytic_file_tok (30 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA HospInfo_analytic_file
+
+
+NOTE: Read 30 rows from HospInfo_analytic_file_tok.
+NOTE: Wrote HospInfo_analytic_file (30 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question 1. What is the distribution of Hospital overall ratings in the State?.
+NOTE: Option TITLE2 changed to Rationale: This analysis will give the view of the States that have more hospitals with high ratings and which States have low rated hospitals. We can then analyze the health of the patients based on this data..
+NOTE: Option FOOTNOTE1 changed to Observation 1: From the above output, We can clearly observe that 8 States in the US have no 4* or 5* hospitals..
+NOTE: Option FOOTNOTE2 changed to Observation 2: Also, most of the states have more 2* and 3* rated hospitals and few highly rated which indicates the need of better health care centers in the country.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

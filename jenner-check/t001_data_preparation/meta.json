@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_preparation",
+  "source_file": "STAT6250-01_w17-team-5_project1_data_preparation.sas",
+  "source_blob_sha": "00618bd2f9c735057f626da6559f9e51d46e8f89",
+  "source_commit": "2b872dfd1975d763c676cf1c1411749859274105",
+  "notes": "Builds HospInfo_analytic_file from the CMS Hospital General Information dataset (Kaggle mirror): PROC SORT NODUPKEY/DUPOUT dedup by Provider_ID, then a RETAIN/KEEP DATA step. Original fetches the .xls over the wire with PROC HTTP + PROC IMPORT; replaced with inline DATALINES (15 synthetic rows, one intentional Provider_ID duplicate) matching the real column names/types and category vocabulary, since Jenner's runner uploads only script text."
+}

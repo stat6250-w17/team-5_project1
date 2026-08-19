@@ -1,0 +1,28 @@
+             Research Question: What is the avalability of Emergency Services based on Hospital Ownership?
+Rationale: The Hospital Ownership is a factor that will impact the avalability of Emergency services.By analyzing the Hospital Owvership by the Emergency services we can determine the the avalability structure of Emergency servicesin Government hospitals compared to Non-profit compared to Proprietary.
+
+                                                   The FREQ Procedure
+
+Table of Emergency_Services by Hospital_Ownership
+
+Frequency
+Percent
+Row Pct
+Col Pct
+
+Emergency_Services |Government - Hospital District or Authority |                         Government - Local |                         Government - State |                                Proprietary |              Voluntary non-profit - Church |               Voluntary non-profit - Other |             Voluntary non-profit - Private |                                       Total
+-------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------
+0                  |                                          1 |                                          0 |                                          0 |                                          1 |                                          0 |                                          1 |                                          1 |                                           4
+                   |                                       3.33 |                                       0.00 |                                       0.00 |                                       3.33 |                                       0.00 |                                       3.33 |                                       3.33 |                                       13.33
+                   |                                      25.00 |                                       0.00 |                                       0.00 |                                      25.00 |                                       0.00 |                                      25.00 |                                      25.00 |                                      100.00
+                   |                                      50.00 |                                       0.00 |                                       0.00 |                                      16.67 |                                       0.00 |                                      33.33 |                                       6.67 |                                       13.33
+-------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------
+1                  |                                          1 |                                          2 |                                          1 |                                          5 |                                          1 |                                          2 |                                         14 |                                          26
+                   |                                       3.33 |                                       6.67 |                                       3.33 |                                      16.67 |                                       3.33 |                                       6.67 |                                      46.67 |                                       86.67
+                   |                                       3.85 |                                       7.69 |                                       3.85 |                                      19.23 |                                       3.85 |                                       7.69 |                                      53.85 |                                      100.00
+                   |                                      50.00 |                                     100.00 |                                     100.00 |                                      83.33 |                                     100.00 |                                      66.67 |                                      93.33 |                                       86.67
+-------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------+--------------------------------------------
+Total              |                                          2 |                                          2 |                                          1 |                                          6 |                                          1 |                                          3 |                                         15 |                                          30
+
+
+Observation 1: The results show that 93.86% of hospitals are equppied with Emergency services and out of the theNon-profit private hospitals have a larger share of 40.21% hospitals with Emergency services

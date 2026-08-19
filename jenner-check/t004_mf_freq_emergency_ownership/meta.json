@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_mf_freq_emergency_ownership",
+  "source_file": "STAT6250-01_w17-team-5_project1_data_analysis_by_MF.sas",
+  "source_blob_sha": "3278cb0dd7058a5fef29672a3d7609c4c6d916ad",
+  "source_commit": "2b872dfd1975d763c676cf1c1411749859274105",
+  "notes": "First research question in MF's file: PROC FREQ cross-tab of Emergency_Services by Hospital_Ownership, with the original title/footnote text. HospInfo_analytic_file inlined as synthetic DATALINES (30 rows) instead of %include-ing the data-preparation file."
+}
