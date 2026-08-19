@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_bp_chart_readmission",
+  "source_file": "STAT6250-01_w17-team-5_project1_data_analysis_by_BP.sas",
+  "source_blob_sha": "b84a72cfc34b35fc65ef3f12ea3f17a11460e9c8",
+  "source_commit": "2b872dfd1975d763c676cf1c1411749859274105",
+  "notes": "BP's readmission chart: filters HospInfo_analytic_file to rows with known Readmission_national_comparison and Hospital_overall_rating, then PROC CHART VBAR on Readmission_national_comparison. HospInfo_analytic_file inlined as synthetic DATALINES (30 rows) instead of %include-ing the data-preparation file. Kept as a separate bundle from t002 for PROC diversity (CHART vs FREQ)."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_rk_freq_state_rating",
+  "source_file": "STAT6250-01_w17-team-5_project1_data_analysis_by_RK.sas",
+  "source_blob_sha": "89c5fa257730d77fbf97363af3cc33f31373e4f3",
+  "source_commit": "2b872dfd1975d763c676cf1c1411749859274105",
+  "notes": "First research question in RK's file: PROC FREQ cross-tab of State by Hospital_overall_rating, with the original title/footnote text. HospInfo_analytic_file inlined as synthetic DATALINES (30 rows) instead of %include-ing the data-preparation file."
+}

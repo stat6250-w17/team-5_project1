@@ -1,0 +1,30 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA HospInfo_analytic_file_tok
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote HospInfo_analytic_file_tok (30 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA HospInfo_analytic_file
+
+
+NOTE: Read 30 rows from HospInfo_analytic_file_tok.
+NOTE: Wrote HospInfo_analytic_file (30 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA readmission
+
+
+NOTE: Read 30 rows from HospInfo_analytic_file.
+NOTE: Wrote readmission (20 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Create Readmission_national_comparison chart.
+NOTE: PROC CHART data=readmission
+
+NOTE: 20 rows read from dataset 'readmission'.

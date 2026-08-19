@@ -1,0 +1,23 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA HospInfo_analytic_file_tok
+
+NOTE: Processing inline DATALINES (30 lines)
+
+NOTE: Read 30 rows from DATALINES.
+NOTE: Wrote HospInfo_analytic_file_tok (30 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA HospInfo_analytic_file
+
+
+NOTE: Read 30 rows from HospInfo_analytic_file_tok.
+NOTE: Wrote HospInfo_analytic_file (30 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Research Question: What is the avalability of Emergency Services based on Hospital Ownership?.
+NOTE: Option TITLE2 changed to Rationale: The Hospital Ownership is a factor that will impact the avalability of Emergency services.By analyzing the Hospital Owvership by the Emergency services we can determine the the avalability structure of Emergency servicesin Government hospitals compared to Non-profit compared to Proprietary..
+NOTE: Option FOOTNOTE1 changed to Observation 1: The results show that 93.86% of hospitals are equppied with Emergency services and out of the theNon-profit private hospitals have a larger share of 40.21% hospitals with Emergency services.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

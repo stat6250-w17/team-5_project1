@@ -1,0 +1,21 @@
+                                Duplicate Provider_ID rows caught by PROC SORT NODUPKEY
+
+   Hospital_Name  State              Hospital_Type              Hospital_Ownership  Hospital_overall_rating  Mortality_national_comparison  Readmission_national_comparison  Patient_experience_national_comp  Timeliness_of_care_national_comp  Efficient_use_of_medical_imaging  Provider_ID  Emergency_Services
+Hospital D Annex  CA     Critical Access Hospitals  Voluntary non-profit - Private  Not Available            Above the National average     Same as the National average     Below the National average        Same as the National average      Below the National average              10013                   1
+
+                                        First 10 rows of HospInfo_analytic_file
+
+Mortality_national_comparison              Hospital_Type              Hospital_Ownership  Timeliness_of_care_national_comp  Readmission_national_comparison  Hospital_overall_rating  Emergency_Services  Patient_experience_national_comp  Efficient_use_of_medical_imaging  State
+Below the National average     Critical Access Hospitals  Voluntary non-profit - Other    Above the National average        Same as the National average     4                                         1  Below the National average        Same as the National average      IL
+Same as the National average   Acute Care Hospitals       Voluntary non-profit - Private  Below the National average        Below the National average       Not Available                             1  Same as the National average      Same as the National average      NY
+Below the National average     Critical Access Hospitals  Voluntary non-profit - Private  Same as the National average      Same as the National average     3                                         0  Same as the National average      Above the National average        IL
+Above the National average     Critical Access Hospitals  Voluntary non-profit - Private  Same as the National average      Same as the National average     Not Available                             1  Below the National average        Below the National average        CA
+Not Available                  Critical Access Hospitals  Voluntary non-profit - Private  Not Available                     Below the National average       4                                         1  Same as the National average      Above the National average        FL
+Same as the National average   Acute Care Hospitals       Government - Local              Same as the National average      Same as the National average     3                                         1  Above the National average        Below the National average        FL
+Same as the National average   Acute Care Hospitals       Voluntary non-profit - Private  Above the National average        Same as the National average     2                                         1  Same as the National average      Same as the National average      FL
+Same as the National average   Acute Care Hospitals       Voluntary non-profit - Other    Not Available                     Not Available                    2                                         1  Same as the National average      Not Available                     IL
+Same as the National average   Acute Care Hospitals       Voluntary non-profit - Other    Above the National average        Same as the National average     3                                         1  Same as the National average      Same as the National average      FL
+Below the National average     Acute Care Hospitals       Voluntary non-profit - Church   Above the National average        Same as the National average     4                                         1  Above the National average        Same as the National average      IL
+
+... 4 more observations (showing 10 of 14)
+
